@@ -55,6 +55,28 @@
   ],
   "articles": [
     {
+      "id": "37bdfcf3-ebd4-4928-8b63-8379a0dda7d8",
+      "show": "agape-ministries",
+      "author": "Mr. Mac",
+      "title": "Title Example",
+      "body": "Test test test 123",
+      "description": "",
+      "category": "Reflection",
+      "scripture": "Genesis 1:2",
+      "scriptureReferences": [],
+      "relatedEpisodes": [],
+      "image": "",
+      "references": [],
+      "video": "",
+      "link": "",
+      "feedFeatured": false,
+      "feedEnd": "",
+      "status": "pending",
+      "createdAt": "2026-12-03T21:54:05.604Z",
+      "updatedAt": "2026-12-03T21:54:05.604Z",
+      "history": []
+    },
+    {
       "id": "42952d0e-3552-4e9d-b35d-ecfa29701a42",
       "show": "kingdom-city",
       "author": "Chris",
